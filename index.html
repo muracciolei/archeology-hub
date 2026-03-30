@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Global Archaeology News — Latest Discoveries &amp; Excavations</title>
+
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Global Archaeology News aggregates the latest archaeological discoveries, excavations, research findings, and ancient civilization updates from trusted sources worldwide.">
+  <meta name="keywords" content="archaeology, news, discoveries, excavations, ancient civilizations, artifacts, research, history, anthropology">
+  <meta name="author" content="Global Archaeology News">
+  <meta name="robots" content="index, follow">
+  <meta name="language" content="English">
+  <meta name="revisit-after" content="1 day">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Global Archaeology News — Latest Discoveries &amp; Excavations">
+  <meta property="og:description" content="Aggregating the latest archaeological discoveries, excavations, and findings from trusted sources worldwide.">
+  <meta property="og:url" content="https://global-archaeology-news.example.com/">
+  <meta property="og:site_name" content="Global Archaeology News">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:image" content="https://global-archaeology-news.example.com/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Global Archaeology News — Latest Discoveries &amp; Excavations">
+  <meta name="twitter:description" content="Aggregating the latest archaeological discoveries, excavations, and findings from trusted sources worldwide.">
+  <meta name="twitter:image" content="https://global-archaeology-news.example.com/og-image.png">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="alternate icon" href="favicon.ico">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- JSON-LD Structured Data -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "Global Archaeology News",
+    "url": "https://global-archaeology-news.example.com/",
+    "description": "Aggregating the latest archaeological discoveries, excavations, and findings from trusted sources worldwide.",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Global Archaeology News",
+      "url": "https://global-archaeology-news.example.com/"
+    }
+  }
+  </script>
+</head>
+<body>
+
+  <!-- Skip to Content -->
+  <a href="#main-content" class="skip-link" aria-label="Skip to main content">Skip to content</a>
+
+  <!-- Header -->
+  <header role="banner" class="site-header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <h1 class="site-title">Global Archaeology News</h1>
+        <p class="site-subtitle">Latest discoveries, excavations, and archaeological findings worldwide</p>
+      </div>
+
+      <div class="header-controls">
+        <!-- Dark/Light Mode Toggle -->
+        <button
+          type="button"
+          id="theme-toggle"
+          class="btn-icon"
+          aria-label="Toggle dark mode"
+          title="Toggle dark mode"
+        >
+          <svg class="icon icon-sun" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"/>
+            <line x1="12" y1="1" x2="12" y2="3"/>
+            <line x1="12" y1="21" x2="12" y2="23"/>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+            <line x1="1" y1="12" x2="3" y2="12"/>
+            <line x1="21" y1="12" x2="23" y2="12"/>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+          </svg>
+          <svg class="icon icon-moon" xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+          </svg>
+        </button>
+
+        <!-- Search Bar -->
+        <form role="search" class="search-form" aria-label="Search articles">
+          <label for="search-input" class="sr-only">Search articles</label>
+          <input
+            type="search"
+            id="search-input"
+            class="search-input"
+            placeholder="Search articles..."
+            autocomplete="off"
+            aria-label="Search articles"
+          >
+          <button type="submit" class="btn-icon search-submit" aria-label="Submit search">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="11" cy="11" r="8"/>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </button>
+        </form>
+
+        <!-- Auto-Refresh Toggle -->
+        <button
+          type="button"
+          id="auto-refresh-toggle"
+          class="btn-icon"
+          aria-label="Toggle auto-refresh"
+          title="Toggle auto-refresh"
+          aria-pressed="false"
+        >
+          <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <polyline points="23 4 23 10 17 10"/>
+            <polyline points="1 20 1 14 7 14"/>
+            <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Category Filter Bar -->
+  <nav role="navigation" class="category-bar" aria-label="Category filters">
+    <ul class="category-list" role="list">
+      <li><button type="button" class="category-btn active" data-category="all" aria-pressed="true" aria-label="Show all categories">All</button></li>
+      <li><button type="button" class="category-btn" data-category="discoveries" aria-pressed="false" aria-label="Filter by Discoveries">Discoveries</button></li>
+      <li><button type="button" class="category-btn" data-category="excavations" aria-pressed="false" aria-label="Filter by Excavations">Excavations</button></li>
+      <li><button type="button" class="category-btn" data-category="ancient-civilizations" aria-pressed="false" aria-label="Filter by Ancient Civilizations">Ancient Civilizations</button></li>
+      <li><button type="button" class="category-btn" data-category="artifacts" aria-pressed="false" aria-label="Filter by Artifacts">Artifacts</button></li>
+      <li><button type="button" class="category-btn" data-category="research" aria-pressed="false" aria-label="Filter by Research">Research</button></li>
+    </ul>
+
+    <!-- Sorting Controls -->
+    <div class="sorting-controls">
+      <label for="sort-select" class="sr-only">Sort articles</label>
+      <select id="sort-select" class="sort-select" aria-label="Sort articles by">
+        <option value="newest">Newest</option>
+        <option value="oldest">Oldest</option>
+        <option value="relevant">Most Relevant</option>
+      </select>
+    </div>
+  </nav>
+
+  <!-- Main Content Area -->
+  <div class="content-wrapper">
+
+    <!-- Sidebar -->
+    <aside role="complementary" class="sidebar" id="sidebar" aria-label="Feed filters and information">
+      <!-- Mobile Sidebar Toggle -->
+      <button
+        type="button"
+        class="sidebar-toggle"
+        id="sidebar-toggle"
+        aria-label="Toggle sidebar"
+        aria-expanded="true"
+        aria-controls="sidebar-panel"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <line x1="3" y1="12" x2="21" y2="12"/>
+          <line x1="3" y1="6" x2="21" y2="6"/>
+          <line x1="3" y1="18" x2="21" y2="18"/>
+        </svg>
+        <span>Filters</span>
+      </button>
+
+      <div class="sidebar-panel" id="sidebar-panel">
+
+        <!-- Feed Sources -->
+        <section class="sidebar-section" aria-labelledby="feed-sources-heading">
+          <h2 id="feed-sources-heading" class="sidebar-heading">Feed Sources</h2>
+          <fieldset class="checkbox-group">
+            <legend class="sr-only">Select feed sources</legend>
+            <label class="checkbox-label">
+              <input type="checkbox" name="source" value="archaeology-news" checked aria-label="Archaeology News Network">
+              <span>Archaeology News Network</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="source" value="heritage-daily" checked aria-label="Heritage Daily">
+              <span>Heritage Daily</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="source" value="past-horizons" checked aria-label="Past Horizons">
+              <span>Past Horizons</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="source" value="science-daily" checked aria-label="Science Daily Archaeology">
+              <span>Science Daily Archaeology</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="source" value="national-geographic" checked aria-label="National Geographic">
+              <span>National Geographic</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="source" value="current-world-archaeology" checked aria-label="Current World Archaeology">
+              <span>Current World Archaeology</span>
+            </label>
+          </fieldset>
+        </section>
+
+        <!-- Region Filters -->
+        <section class="sidebar-section" aria-labelledby="region-filters-heading">
+          <h2 id="region-filters-heading" class="sidebar-heading">Regions</h2>
+          <fieldset class="checkbox-group">
+            <legend class="sr-only">Filter by region</legend>
+            <label class="checkbox-label">
+              <input type="checkbox" name="region" value="europe" checked aria-label="Europe">
+              <span>Europe</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="region" value="middle-east" checked aria-label="Middle East">
+              <span>Middle East</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="region" value="americas" checked aria-label="Americas">
+              <span>Americas</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="region" value="asia" checked aria-label="Asia">
+              <span>Asia</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="region" value="africa" checked aria-label="Africa">
+              <span>Africa</span>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" name="region" value="oceania" checked aria-label="Oceania">
+              <span>Oceania</span>
+            </label>
+          </fieldset>
+        </section>
+
+        <!-- Trending Keywords -->
+        <section class="sidebar-section" aria-labelledby="trending-heading">
+          <h2 id="trending-heading" class="sidebar-heading">Trending Keywords</h2>
+          <ul class="tag-list" role="list" aria-label="Trending keywords">
+            <li><button type="button" class="tag-btn" aria-label="Filter by Mesopotamia">Mesopotamia</button></li>
+            <li><button type="button" class="tag-btn" aria-label="Filter by Bronze Age">Bronze Age</button></li>
+            <li><button type="button" class="tag-btn" aria-label="Filter by Roman Empire">Roman Empire</button></li>
+            <li><button type="button" class="tag-btn" aria-label="Filter by Egyptian Tombs">Egyptian Tombs</button></li>
+            <li><button type="button" class="tag-btn" aria-label="Filter by Paleolithic">Paleolithic</button></li>
+            <li><button type="button" class="tag-btn" aria-label="Filter by DNA Analysis">DNA Analysis</button></li>
+            <li><button type="button" class="tag-btn" aria-label="Filter by Shipwreck">Shipwreck</button></li>
+            <li><button type="button" class="tag-btn" aria-label="Filter by Cave Paintings">Cave Paintings</button></li>
+          </ul>
+        </section>
+
+        <!-- Last Updated -->
+        <section class="sidebar-section" aria-labelledby="last-updated-sidebar-heading">
+          <h2 id="last-updated-sidebar-heading" class="sidebar-heading">Last Updated</h2>
+          <time id="sidebar-last-updated" datetime="2026-03-29T18:48:00+02:00" class="last-updated-value">March 29, 2026 — 18:48</time>
+        </section>
+      </div>
+    </aside>
+
+    <!-- Articles Section -->
+    <main role="main" id="main-content" class="articles-main" aria-label="Articles feed">
+
+      <!-- Live region for dynamic status announcements -->
+      <div class="sr-only" aria-live="polite" aria-atomic="true" id="status-announcer"></div>
+
+      <!-- Articles Grid -->
+      <div class="articles-grid" id="articles-grid" aria-label="Archaeology articles" role="feed" aria-busy="true">
+
+        <!-- Loading Skeleton Placeholders -->
+        <article class="skeleton-card" aria-hidden="true">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-category"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-text"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton-meta">
+              <div class="skeleton skeleton-date"></div>
+              <div class="skeleton skeleton-source"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="skeleton-card" aria-hidden="true">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-category"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-text"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton-meta">
+              <div class="skeleton skeleton-date"></div>
+              <div class="skeleton skeleton-source"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="skeleton-card" aria-hidden="true">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-category"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-text"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton-meta">
+              <div class="skeleton skeleton-date"></div>
+              <div class="skeleton skeleton-source"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="skeleton-card" aria-hidden="true">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-category"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-text"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton-meta">
+              <div class="skeleton skeleton-date"></div>
+              <div class="skeleton skeleton-source"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="skeleton-card" aria-hidden="true">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-category"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-text"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton-meta">
+              <div class="skeleton skeleton-date"></div>
+              <div class="skeleton skeleton-source"></div>
+            </div>
+          </div>
+        </article>
+
+        <article class="skeleton-card" aria-hidden="true">
+          <div class="skeleton skeleton-image"></div>
+          <div class="skeleton-body">
+            <div class="skeleton skeleton-category"></div>
+            <div class="skeleton skeleton-title"></div>
+            <div class="skeleton skeleton-text"></div>
+            <div class="skeleton skeleton-text short"></div>
+            <div class="skeleton-meta">
+              <div class="skeleton skeleton-date"></div>
+              <div class="skeleton skeleton-source"></div>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <!-- Empty State -->
+      <div class="state-message empty-state" id="empty-state" hidden aria-label="No articles found">
+        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"/>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"/>
+          <line x1="8" y1="8" x2="14" y2="14"/>
+          <line x1="14" y1="8" x2="8" y2="14"/>
+        </svg>
+        <h2>No articles found</h2>
+        <p>Try adjusting your filters or search terms to find what you're looking for.</p>
+      </div>
+
+      <!-- Error State -->
+      <div class="state-message error-state" id="error-state" hidden aria-label="Error loading articles" role="alert">
+        <svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="10"/>
+          <line x1="12" y1="8" x2="12" y2="12"/>
+          <line x1="12" y1="16" x2="12.01" y2="16"/>
+        </svg>
+        <h2>Unable to load articles</h2>
+        <p>Something went wrong while fetching the latest news. Please try again later.</p>
+        <button type="button" class="btn-retry" id="retry-btn" aria-label="Retry loading articles">Retry</button>
+      </div>
+
+    </main>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button
+    type="button"
+    id="back-to-top"
+    class="back-to-top"
+    aria-label="Back to top"
+    title="Back to top"
+    hidden
+  >
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"/>
+    </svg>
+  </button>
+
+  <!-- Toast Notification Container -->
+  <div
+    class="toast-container"
+    id="toast-container"
+    aria-live="polite"
+    aria-label="Notifications"
+    role="log"
+  ></div>
+
+  <!-- Footer -->
+  <footer role="contentinfo" class="site-footer">
+    <div class="footer-inner">
+      <div class="footer-about">
+        <h2 class="footer-heading">About</h2>
+        <p>Global Archaeology News is a free aggregation service that collects and displays archaeological news from trusted RSS feeds. Content is sourced from leading archaeological publications and institutions.</p>
+      </div>
+
+      <div class="footer-sources">
+        <h2 class="footer-heading">Sources</h2>
+        <ul>
+          <li><a href="https://archaeologynewsnetwork.blogspot.com/" target="_blank" rel="noopener noreferrer" aria-label="Archaeology News Network (opens in new tab)">Archaeology News Network</a></li>
+          <li><a href="https://www.heritagedaily.com/" target="_blank" rel="noopener noreferrer" aria-label="Heritage Daily (opens in new tab)">Heritage Daily</a></li>
+          <li><a href="https://www.pasthorizonspr.com/" target="_blank" rel="noopener noreferrer" aria-label="Past Horizons (opens in new tab)">Past Horizons</a></li>
+          <li><a href="https://www.sciencedaily.com/news/earth_climate/archaeology/" target="_blank" rel="noopener noreferrer" aria-label="Science Daily Archaeology (opens in new tab)">Science Daily</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-meta">
+        <h2 class="footer-heading">Info</h2>
+        <p>Last update: <time id="footer-last-updated" datetime="2026-03-29T18:48:00+02:00">March 29, 2026 — 18:48</time></p>
+        <p>RSS feeds are provided by their respective publishers. All content belongs to the original authors and publications.</p>
+        <p>Licensed under open aggregation for personal, non-commercial use.</p>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Global Archaeology News. Content sourced via RSS from third-party publishers.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script type="module" src="rss.js"></script>
+  <script type="module" src="main.js"></script>
+
+</body>
+</html>
